@@ -6,7 +6,7 @@ A lightweight full-stack web application built with **Python**, **Flask**, and *
 I built this web application to practice connecting a Python backend to a relational SQLite database with full **CRUD (Create, Read, Update, Delete)** functionality. My goal was to replace static spreadsheets with a clean browser interface that enforces strict server-side input validation against empty fields, negative prices, or invalid product IDs.
 
 ## 📸 Live Preview
-<img width="224" height="134" alt="image" src="https://github.com/user-attachments/assets/5796bf75-d50b-44ef-a45b-f3d5b02983f6" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/5796bf75-d50b-44ef-a45b-f3d5b02983f6" />
 
 ## ✨ Key Features
 * 🌱 **Automated Database Seeding:** Initializes a local SQLite database (`nursery.db`) and populates starter inventory on launch.
