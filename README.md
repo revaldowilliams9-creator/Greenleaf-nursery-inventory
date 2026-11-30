@@ -5,15 +5,15 @@ A lightweight full-stack web application built with **Python**, **Flask**, and *
 ## 💡 Why I Built This
 I built this web application to practice connecting a Python backend to a relational SQLite database with full **CRUD (Create, Read, Update, Delete)** functionality. My goal was to replace static spreadsheets with a clean browser interface that enforces strict server-side input validation against empty fields, negative prices, or invalid product IDs.
 
+## 📸 Live Preview
+<img width="224" height="134" alt="image" src="https://github.com/user-attachments/assets/5796bf75-d50b-44ef-a45b-f3d5b02983f6" />
+
 ## ✨ Key Features
 * 🌱 **Automated Database Seeding:** Initializes a local SQLite database (`nursery.db`) and populates starter inventory on launch.
 * ➕ **Add New Inventory (`/add`):** Allows staff to insert new plants into the catalog with server-side validation for names and non-negative ZAR (`R`) pricing.
 * 📋 **Live Inventory View (`/plants`):** Queries the database and renders a clean HTML table of plant IDs, names, prices, and inline delete actions.
 * 🛡️ **Validated Price Updates (`/update`):** Supports both `GET` and `POST` requests with validation to reject missing fields, negative prices, or non-existent plant IDs.
 * 🗑️ **Delete Discontinued Stock (`/delete/<id>`):** Handles `POST` deletion requests with browser confirmation prompts to safely remove items from the catalog.
-
-## 📸 Live Preview
-<img width="400" height="300" alt="image" src="https://github.com" />
 
 ## 🛣️ Application Routes
 
