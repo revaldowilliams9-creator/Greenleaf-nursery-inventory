@@ -1,27 +1,29 @@
 # 🌿 GreenLeaf Nursery Inventory Manager
 
-A lightweight full-stack web application built with **Python**, **Flask**, and **SQLite** that allows nursery staff to view current plant inventory and dynamically update retail pricing through a browser interface.
+A lightweight full-stack web application built with **Python**, **Flask**, and **SQLite** that allows nursery staff to manage plant inventory—adding new stock, viewing live pricing, updating retail prices, and removing discontinued plants through a browser interface.
 
 ## 💡 Why I Built This
-I built this web application to practice connecting a Python backend to a relational SQLite database with full CRUD functionality. My goal was to replace static spreadsheets with a clean browser interface that enforces strict server-side input validation against negative prices or invalid product IDs.
+I built this web application to practice connecting a Python backend to a relational SQLite database with full **CRUD (Create, Read, Update, Delete)** functionality. My goal was to replace static spreadsheets with a clean browser interface that enforces strict server-side input validation against empty fields, negative prices, or invalid product IDs.
 
 ## ✨ Key Features
 * 🌱 **Automated Database Seeding:** Initializes a local SQLite database (`nursery.db`) and populates starter inventory on launch.
-* 🧭 **Home Navigation Hub (`/`):** Provides quick browser navigation across inventory and pricing routes.
-* 📋 **Live Inventory View (`/plants`):** Queries the database and renders a clean HTML table of plant IDs, names, and prices in ZAR (`R`).
-* 🛡️ **Validated Price Updates (`/update`):** Supports both `GET` and `POST` requests with server-side validation to reject missing fields, negative prices, or non-existent plant IDs.
+* ➕ **Add New Inventory (`/add`):** Allows staff to insert new plants into the catalog with server-side validation for names and non-negative ZAR (`R`) pricing.
+* 📋 **Live Inventory View (`/plants`):** Queries the database and renders a clean HTML table of plant IDs, names, prices, and inline delete actions.
+* 🛡️ **Validated Price Updates (`/update`):** Supports both `GET` and `POST` requests with validation to reject missing fields, negative prices, or non-existent plant IDs.
+* 🗑️ **Delete Discontinued Stock (`/delete/<id>`):** Handles `POST` deletion requests with browser confirmation prompts to safely remove items from the catalog.
 
 ## 📸 Live Preview
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/557405a9-446c-4f77-ac07-4dd528ca62e2" />
-
+<img width="400" height="300" alt="image" src="https://github.com" />
 
 ## 🛣️ Application Routes
 
-| Route | Methods | Description |
-| :--- | :--- | :--- |
-| `/` | `GET` | Welcome page with navigation links to inventory and price updates |
-| `/plants` | `GET` | Displays the live plant catalog and current ZAR pricing |
-| `/update` | `GET`, `POST` | Form and backend handler for validating and updating plant prices |
+| Route | Methods | CRUD Action | Description |
+| :--- | :--- | :--- | :--- |
+| `/` | `GET` | — | Welcome page with navigation links across all inventory features |
+| `/add` | `GET`, `POST` | **Create** | Form and backend handler to validate and add new plants |
+| `/plants` | `GET` | **Read** | Displays the live plant catalog, current ZAR pricing, and delete buttons |
+| `/update` | `GET`, `POST` | **Update** | Form and backend handler for validating and updating plant prices |
+| `/delete/<id>` | `POST` | **Delete** | Removes a specific plant entry by ID and redirects back to `/plants` |
 
 ## 🛠️ Tech Stack
 * **Backend:** Python 3, Flask
@@ -32,7 +34,7 @@ I built this web application to practice connecting a Python backend to a relati
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/revaldowilliams9-creator/Greenleaf-nursery-inventory.git
+   git clone https://github.com
    cd Greenleaf-nursery-inventory
    ```
 
@@ -43,4 +45,4 @@ I built this web application to practice connecting a Python backend to a relati
    ```
 
 3. **Open the app in your browser:**
-   Navigate to `http://127.0.0` to access the nursery dashboard.
+   Navigate to `http://127.0.0.1:5000` to access the nursery dashboard.
